@@ -1,5 +1,5 @@
 #!/bin/bash
-# POOM BOX flash script (v0.8)
+# POOM BOX flash script (v0.9)
 # Flashes the firmware that the build script made onto the POOM.
 # First hold A while you turn the POOM on, then plug it into the Mac.
 # Run it with:  bash ~/Downloads/poombox-flash.sh

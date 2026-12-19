@@ -1,5 +1,12 @@
 # What's new
 
+## 0.9
+- Fixed: loud bass made him think somebody had knocked on the table or picked him up. He'd take his glasses off and lose the beat.
+- He tells you if he's in a good spot, every time you put him down. Nothing to press.
+- He's chilled out. More nodding, smaller moves, calmer faces, and his shades stay on while he dances.
+- The lights swell on every beat.
+- Gone: knocking on the table, and the screen on the down button.
+
 ## 0.8
 - He finds the beat sooner, and lets go of the old one faster when the song changes.
 - He moves to every thump the moment he feels it, not just the ones on the beat.

@@ -12,7 +12,7 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 
 *Really him, on a real speaker. Flashing lights, obviously.*
 
-**Version 0.8** · [Meet him](#meet-poom-box) · [How to use him](#how-to-use-him) · [How he feels music](#how-he-feels-music) · [Put him on your POOM](#put-him-on-your-poom)
+**Version 0.9** · [Meet him](#meet-poom-box) · [How to use him](#how-to-use-him) · [How he feels music](#how-he-feels-music) · [Put him on your POOM](#put-him-on-your-poom)
 
 ## Meet POOM BOX
 
@@ -24,11 +24,13 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 
 **Dislikes:** Silence. Whoever just stopped the music. Being spun around, although he did see two of you.
 
-**Says:** "CRANK UP THE BASS!" And that's about it. He only speaks up when he can't feel enough bass. He's here to dance, not to chat.
+**Says:** "CRANK UP THE BASS!" when he can't feel enough of it, and "GREAT SPOT!" when you've put him somewhere good. That's about it. He's here to dance, not to chat.
 
-**Wears:** Classic shades for hip-hop, rock and country, shutters for house and trap, hearts for Latin and waltzes, and a robot visor for drum and bass. He picks one pair for a song and sticks with it. He takes this very seriously.
+**Wears:** Classic shades for hip-hop, rock and country, shutters for house and trap, hearts for Latin and waltzes, and a robot visor for drum and bass. He keeps a pair on for at least three minutes, because he takes this very seriously.
 
-**Signature move:** The Poom Bop. Every fourth move, whether you asked for it or not.
+**Style:** Chill. A steady nod and a small smile. He doesn't need to try hard, and he knows it.
+
+**Signature move:** The Poom Bop. Every eighth move, whether you asked for it or not.
 
 **Dream:** A bigger subwoofer.
 
@@ -42,7 +44,7 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 
 ![The POOM BOX title screen, with dancing speakers and lights](pictures/poom-box.gif)
 
-That's it. He does everything else by himself. If nothing happens, he'll tell you to crank it up, and he's usually right.
+That's it. There's nothing to set up and nothing to press. He keeps adjusting himself to the music and the room. If nothing happens, he'll tell you to crank it up, and he's usually right.
 
 ![POOM BOX dancing to house, rock and drum and bass](pictures/dancing.gif)
 
@@ -51,7 +53,6 @@ That's it. He does everything else by himself. If nothing happens, he'll tell yo
 - **Pick him up and dance with him.** Bounce and he bounces. Sway slowly and he slow dances.
 - **Spin around.** He'll regret it.
 - **Put him back down.** He misses you straight away.
-- **Knock on the table.** Somebody's home.
 - **Turn him face down.** Bedtime.
 - **Stop the music.** Go on. Look at his face.
 - **Play a song with a big drop.** When the bass cuts out he holds his breath, the lights wind up, and then it all comes back at once.
@@ -63,12 +64,24 @@ You never need to press anything, but these are there:
 | Button | What it does |
 | --- | --- |
 | Up | Lights: party, rainbow or off |
-| Down | Shows what he's feeling: the bass, the speed and the rhythm |
 | B, twice | Leave |
 
 ### Good spots for him
 
-He can only dance to what reaches him. Standing on top of the speaker is best. Right beside it on a wooden table or shelf is great too. Thick carpet, a heavy stone counter, or a speaker on the other side of the room won't give him much. Press **down** and watch the bass graph while you move him around, and you'll find the sweet spot.
+He can only dance to what reaches him. Standing on top of the speaker is best. Right beside it on a wooden table or shelf is great too. Thick carpet, a heavy stone counter, or a speaker on the other side of the room won't give him much.
+
+He'll help you find the best place. Put him down, play something, and after about seven seconds of bass he tells you what he thinks:
+
+| He says | What it means |
+| --- | --- |
+| GREAT SPOT! | Leave him there |
+| A BIT CLOSER? | He can dance here, but he'd like more bass |
+| MOVE ME CLOSER! | He can hardly feel it |
+| TOO SHAKY, MOVE ME BACK | It's shaking him harder than his chip can measure |
+| BEST SPOT YET! | Better than the other places you've tried |
+| MY OLD SPOT WAS BETTER | Put him back |
+
+Pick him up and stand him somewhere else, and he checks again. Keep the same song and volume while you compare. He remembers the best spot for three minutes.
 
 Headphones are just rude.
 
@@ -100,20 +113,19 @@ Every thump he feels moves him the moment it lands, even between beats. When he 
 
 ### 5. Dancing
 
-The face and the dance are separate. He has **35 faces** and **14 dances**, and any face can go with any dance. Nodding and turning move the middle of his face further than the edges, so a flat screen looks like a round head. He starts moving early, so the bottom of each nod lands right on the beat. His eyebrows, glasses and mouth follow a moment later, because that's what loose things do.
+The face and the dance are separate. He has **22 faces** and **8 dances**, and any face can go with any dance. Every other move is a plain nod, because he's cool about it. Nodding and turning move the middle of his face further than the edges, so a flat screen looks like a round head. He starts moving early, so the bottom of each nod lands right on the beat. His eyebrows, glasses and mouth follow a moment later, because that's what loose things do.
 
 He starts small and gets bigger as the song goes on. Every rhythm has its own dances and faces.
 
 ### 6. Knowing when you're holding him
 
-- **Slow movement** from the motion chip tells him he's been picked up, and how you're bouncing or swaying. He finds *your* beat the same way you'd tap along to a song.
+- **Slow movement** from the motion chip tells him he's been picked up, and how you're bouncing or swaying. The louder the bass, the surer he has to be that it's you and not the speaker. He finds *your* beat the same way you'd tap along to a song.
 - **The turning sensor** in the same chip knows when you spin.
 - **Gravity** tells him when he's face down.
-- **One sharp jolt** while he's standing still means somebody knocked.
 
 ### 7. The lights
 
-All nine lights follow the rhythm's own thumps. There are nine patterns: some chase round him, some swap sides, some flood him with a new colour on each beat, and one is a bass meter that shows what he really feels. The colours come from the whole rainbow and change every few beats, so it never looks the same for long. They get as bright as they can without asking too much of the battery.
+All nine lights swell on the beat and fade before the next one. There are seven patterns: some chase round him, some swap sides, and some flood him with colour. The colours come from the whole rainbow, a couple at a time. They get as bright as they can without asking too much of the battery.
 
 ### What he doesn't do
 

@@ -166,7 +166,7 @@ static bool imu_start_(void)
            imu_write_(0x12U, 0x44U) &&      /* whole readings only, and let long reads run on */
            imu_write_(0x10U, 0x60U) &&      /* movement: 416 a second, 2 g, nothing smoothed away below 200 Hz */
            imu_write_(0x17U, 0x00U) &&
-           imu_write_(0x11U, 0x4CU) &&      /* turning: 104 a second, up to 2000 degrees a second */
+           imu_write_(0x11U, 0x2CU) &&      /* turning: 26 a second, up to 2000 degrees a second. The chip smooths away bass at this speed */
            imu_write_(0x16U, 0x00U) &&
            imu_write_(0x08U, 0x01U) &&      /* store every movement reading, and no turning */
            imu_write_(0x0AU, 0x36U);        /* keep storing at 416, dropping the oldest if it fills */

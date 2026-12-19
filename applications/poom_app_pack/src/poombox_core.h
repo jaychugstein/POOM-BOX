@@ -33,7 +33,7 @@ typedef struct {
     bool quit, save_dirty;
 
     /* ---- feeling ---- */
-    float bq[3][2][2], k[2][5], lp1, lp2, grav[3], slow[3];
+    float bq[3][2][2], k[2][5], lp1, lp2, grav[3], slow1[3], slow[3];
     float env[4];
     uint8_t env_i, dec; uint16_t boot;
     float rate; uint32_t rate_n; int64_t rate_us;       /* how fast the chip really runs: no two are the same */
@@ -41,7 +41,6 @@ typedef struct {
     uint16_t on_i, on_n;
     int64_t on_us;                       /* when the newest thump reading was felt */
     float level, floor_, usual;          /* bass now, with nothing playing, and usual for this song: in mg */
-    uint8_t graph[PB_W]; uint8_t graph_i, graph_div; float graph_max;
 
     /* ---- working out the beat, a bit at a time ---- */
     uint8_t snap[PB_FRAMES]; uint16_t snap_n; int64_t snap_us; float snap_sd;
@@ -51,18 +50,19 @@ typedef struct {
     uint32_t passes, on_total, think_at, loud_at; uint16_t quiet_n; bool quick; uint8_t fresh, doubt;
 
     /* ---- being held ---- */
-    float lin[3], move_rms, gyro[3], gyro_rms, peak_hi, dir_hist, mv_lp, mv_amp, mv_prev, mv_prev2;
+    float lin[3], move_rms, gyro[3], turn[3], gyro_rms, peak_hi, dir_hist, mv_lp, mv_amp, mv_prev, mv_prev2;
     uint8_t axis; float axis_e[6];
     bool held, face_down; int8_t up_sign; uint32_t held_ms, put_ms, still_ms, moved_ms, down_ms;
     uint32_t pk_ms[6]; uint8_t pk_n; bool dancing; float your_bpm, hype; uint32_t danced_ms;
-    uint32_t dizzy_ms, tapped_ms, spin_ms, free_ms, shake_ms[6]; uint8_t shake_i;
+    uint32_t dizzy_ms, spin_ms, free_ms, shake_ms[6]; uint8_t shake_i;
 
     /* ---- the show ---- */
     uint32_t now, open_ms, press_ms, leave_ms, toast_ms, scene_ms; char toast[24];
-    bool title, feel_view;
-    uint8_t lights, pair, next_pair, how; int64_t swap_us; int32_t swap_len;
-    uint8_t scene; int32_t phrase; uint8_t act, act_next, mid, last_acts[4], dance, dance_next, last_dances[3], pat; uint16_t phrases;
-    uint8_t want; uint32_t want_ms; bool worn, half; float worn_bpm; uint32_t worn_ms;
+    bool title, spot_said, telling;
+    float spot, spot_best; uint32_t spot_ms, spot_play, best_ms, clip_n; float clip;      /* how good is the place he's standing? */
+    uint8_t lights, pair, next_pair; int64_t swap_us; int32_t swap_len;
+    uint8_t scene; int32_t phrase; uint8_t act, act_next, last_acts[4], dance, dance_next, last_dances[3], pat; uint16_t phrases;
+    uint8_t want; uint32_t want_ms; bool worn; float worn_bpm; uint32_t worn_ms;
     float on_avg, trust; uint32_t kick_ms; uint16_t kicks;     /* each thump, the moment it's felt */
     const char *line; uint32_t say_ms; uint16_t say_len; uint8_t said;
     float hue, spread; uint8_t colours, last_pats[3]; uint16_t kick_seen; int turn_seen; uint32_t faint_ms;     /* the lights */

@@ -44,11 +44,11 @@ void pb_accel(pb_t *g, const int16_t raw[3], int64_t t_us)
     if (!g->rate_n) g->rate_us = t_us;
     if (++g->rate_n > 4096) { const float r = 4096e6f / (float)(t_us - g->rate_us); if (r > 370 && r < 460) g->rate += (r - g->rate) * (absf(r - g->rate) > 4 ? 1 : .4f); g->rate_n = 0; }
     for (int i = 0; i < 3; ++i) {
-        const float mg = (float)raw[i] * 0.061f;
-        if (g->grav[0] == 0 && g->grav[1] == 0 && g->grav[2] == 0) { g->slow[i] = mg; if (i == 2) { g->grav[0] = g->slow[0]; g->grav[1] = g->slow[1]; g->grav[2] = g->slow[2] + 0.01f; } }
+        const float mg = (float)raw[i] * 0.061f; if (raw[i] > 32000 || raw[i] < -32000) g->clip_n++;
+        if (g->grav[0] == 0 && g->grav[1] == 0 && g->grav[2] == 0) { g->slow1[i] = g->slow[i] = mg; if (i == 2) { g->grav[0] = g->slow[0]; g->grav[1] = g->slow[1]; g->grav[2] = g->slow[2] + 0.01f; } }
         const float y = bq(g->k[1], g->bq[i][1], bq(g->k[0], g->bq[i][0], mg - g->grav[i]));
         e += absf(y);
-        g->slow[i] += (mg - g->slow[i]) * 0.10f;                 /* up to about 7 Hz: hands, not music */
+        g->slow1[i] += (mg - g->slow1[i]) * 0.10f; g->slow[i] += (g->slow1[i] - g->slow[i]) * 0.10f;      /* twice over, so even loud bass doesn't feel like hands */
         g->grav[i] += (mg - g->grav[i]) * 0.004f;
         j = maxf(j, absf(mg - g->slow[i]));
     }
@@ -68,8 +68,6 @@ void pb_accel(pb_t *g, const int16_t raw[3], int64_t t_us)
     else if (g->level < g->floor_) g->floor_ += (g->level - g->floor_) * 0.05f; else if (!g->locked && !g->held) g->floor_ += g->floor_ * 0.00004f;
     /* when the music started: the quiet before it mustn't count as part of the song */
     if (g->level > (g->floor_ * 1.4f) + .1f) g->quiet_n = 0; else if (++g->quiet_n > 150) g->loud_at = g->on_total;
-    g->graph_max = maxf(g->graph_max, env);
-    if (++g->graph_div >= 4) { g->graph_div = 0; g->graph[g->graph_i] = (uint8_t)clampf(g->graph_max * 8, 0, 255); g->graph_i = (uint8_t)((g->graph_i + 1) % PB_W); g->graph_max = 0; }
 }
 static const int16_t KER[4] = { 256, 181, 64, 11 };
 static int32_t s_mul[sizeof(BOOK) / sizeof(BOOK[0])];       /* evens them out, so a busy rhythm doesn't beat a simple one */
@@ -168,7 +166,7 @@ static void got_pass(pb_t *g);
 #define FAINT .6f
 #define PATIENCE 6
 #define QUICK_F .6f
-#define DOUBTS 3
+#define DOUBTS 4
 #define FIRST_N 170
 #define WAIT_N 24U
 #define FULL_EACH 4
