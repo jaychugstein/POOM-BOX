@@ -1,5 +1,9 @@
 # What's new
 
+## 0.8
+- He finds the beat sooner, and lets go of the old one faster when the song changes.
+- He moves to every thump the moment he feels it, not just the ones on the beat.
+
 ## 0.7
 - First release on GitHub.
 - New lights: nine patterns, every colour, and new colours every few beats.

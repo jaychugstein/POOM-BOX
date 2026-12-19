@@ -324,12 +324,17 @@ void pb_tick(pb_t *g, int64_t now_us)
             g->phrase = ph; g->phrases++; g->act = g->act_next; g->mid = next_act(g); g->act_next = next_act(g); g->dance = g->dance_next; g->dance_next = next_dance(g, g->phrases); new_pattern(g); recolour(g);
         }
         /* he starts small, and gets into it as he learns the song */
-        const float into = clampf((float)(now_us - g->locked_us) / ((float)B * 16), 0, 1), size = (.7f + (.35f * into)) * clampf(.8f + (.2f * g->level / maxf(.2f, g->usual)), .85f, 1.1f);
+        const float into = clampf((float)(now_us - g->locked_us) / ((float)B * 16), 0, 1), size = (.6f + (.4f * g->trust)) * (.7f + (.35f * into)) * clampf(.8f + (.2f * g->level / maxf(.2f, g->usual)), .85f, 1.1f);
         const bool second = in >= (float)len / 2; if (second != g->half) { g->half = second; if (second) recolour(g); }       /* new colours every four beats */
         act(&f, second ? g->mid : g->act, b);
         if (second && in < ((float)len / 2) + .3f) { pb_face_t o = BASE; o.pair = g->pair; act(&o, g->act, b); blend(&f, &o, &f, ease((in - ((float)len / 2)) / .3f)); }
         dance(&f, g->dance, in * half, size, kick);
+        /* every thump he feels moves him the moment it lands. On the beat he's nodding already, so this is for the ones in
+           between. When he starts to doubt the beat, he leans on what he feels instead */
+        g->trust += ((g->doubt || g->fresh ? .35f : 1) - g->trust) * minf(1, dt * 5);
         if (left < chg) { pb_face_t n = BASE; n.pair = g->pair; act(&n, g->act_next, b); dance(&n, g->dance_next, -left * half, size, kick); blend(&f, &f, &n, ease(1 - (left / chg))); }
+        { const float off = absf(sn(bt * .5f)), now_ = fk * maxf(off * .6f, 1 - g->trust); f.pit += 12 * now_; f.sq += .07f * now_; f.brow -= 1.5f * now_; }
+        if (g->trust < .7f && felt < ago) { ago = felt; big = maxf(big, .8f); }
         lights_dance(g, g->pat, bt, ago, big, hitn);
         break; }
     case SC_STOP: act(&f, st < 3 ? F_SAD : (st < 5 ? F_SIDEEYE : F_SAD), ib); lights_dim(g, 0, 40, 255, .35f * maxf(0, 1 - (st / 6))); break;

@@ -1,5 +1,5 @@
 #!/bin/bash
-# POOM BOX build script (v0.7)
+# POOM BOX build script (v0.8)
 # Puts POOM BOX into the POOM firmware at ~/esp/the_poom and builds it.
 # Run it with:  bash ~/Downloads/poombox-build.sh
 
@@ -10,15 +10,15 @@ fail() { echo; echo "BUILD FAILED: $1"; exit 1; }
 
 # 1. Find the POOM BOX files: the newest PoomBox zip in Downloads or on the Desktop
 #    (or the folder Safari makes when it unzips by itself)
-ZIP="$(ls -t "$HOME"/Downloads/PoomBox-v0.7*.zip "$HOME"/Desktop/PoomBox-v0.7*.zip 2>/dev/null | head -1)"
+ZIP="$(ls -t "$HOME"/Downloads/PoomBox-v0.8*.zip "$HOME"/Desktop/PoomBox-v0.8*.zip 2>/dev/null | head -1)"
 
 TMP="$(mktemp -d)"
 if [ -n "$ZIP" ]; then
   echo "Using $ZIP"
   unzip -q -o "$ZIP" -d "$TMP" || fail "couldn't unzip $ZIP"
 else
-  DIR="$(ls -td "$HOME"/Downloads/PoomBox-v0.7*/ "$HOME"/Desktop/PoomBox-v0.7*/ 2>/dev/null | head -1)"
-  [ -n "$DIR" ] || fail "there's no PoomBox-v0.7 zip or folder in Downloads or on the Desktop"
+  DIR="$(ls -td "$HOME"/Downloads/PoomBox-v0.8*/ "$HOME"/Desktop/PoomBox-v0.8*/ 2>/dev/null | head -1)"
+  [ -n "$DIR" ] || fail "there's no PoomBox-v0.8 zip or folder in Downloads or on the Desktop"
   echo "Using the folder $DIR"
   cp -R "$DIR/." "$TMP/"
 fi

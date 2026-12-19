@@ -12,7 +12,7 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 
 *Really him, on a real speaker. Flashing lights, obviously.*
 
-**Version 0.7** · [Meet him](#meet-poom-box) · [How to use him](#how-to-use-him) · [How he feels music](#how-he-feels-music) · [Put him on your POOM](#put-him-on-your-poom)
+**Version 0.8** · [Meet him](#meet-poom-box) · [How to use him](#how-to-use-him) · [How he feels music](#how-he-feels-music) · [Put him on your POOM](#put-him-on-your-poom)
 
 ## Meet POOM BOX
 
@@ -88,13 +88,15 @@ Next he looks for moments when that shaking suddenly grows. That's a thump. He n
 
 ### 3. Finding the beat
 
-While he nods, he's doing sums. He remembers up to the last ten seconds of thumps and tries more than 200 speeds, from **60 to 180 beats a minute**. For each one, he folds the song over on itself, one bar on top of another. At the wrong speed it turns to mush. At the right speed the thumps stack up into a clear pattern.
+While he nods, he's doing sums. He remembers up to the last eight seconds of thumps and tries more than 200 speeds, from **60 to 180 beats a minute**. For each one, he folds the song over on itself, one bar on top of another. At the wrong speed it turns to mush. At the right speed the thumps stack up into a clear pattern.
 
 He compares that pattern with **more than 40 rhythms he knows**, from four-on-the-floor to a country two-step. He also has a feel for where big thumps usually land: hardest on the one, then the three. Two good looks in a row and he's got it, often in two to five seconds.
 
 ### 4. Staying on it
 
-He checks the beat about twice a second and nudges himself along, so he doesn't drift. He won't jump to a different beat unless it explains what he's feeling much better, several times running. But if his beat stops matching the bass that's playing now, he lets go of it, nods along to each thump, and works out the new one.
+He checks the beat a few times a second and nudges himself along, so he doesn't drift. If his beat stops matching the bass that's playing now, he lets go of it quickly, nods along to each thump, and works out the new one.
+
+Every thump he feels moves him the moment it lands, even between beats. When he starts to doubt the beat, he trusts his feet over his sums.
 
 ### 5. Dancing
 

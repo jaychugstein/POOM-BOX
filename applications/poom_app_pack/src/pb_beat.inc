@@ -92,7 +92,7 @@ static void beat_init(pb_t *g)
 static float near_(float a, float b) { return absf((a / b) - 1); }
 static int32_t beat_us(const pb_t *g) { return (int32_t)(60e6f / g->bpm); }
 static float s_fit[2][BPM_STEPS];               /* how well each speed did: for anything, and for the beat he's on */
-/* fold ten seconds of thumps into one bar at this speed, and see which rhythm it looks like */
+/* fold the last few seconds of thumps into one bar at this speed, and see which rhythm it looks like */
 static void try_speed(pb_t *g, int beats, int step)
 {
     const float bpm = BPM_LO + (0.5f * (float)step);
@@ -166,20 +166,25 @@ static void got_pass(pb_t *g);
 #define EARLY_M 1.12f
 #define LATE_M 1.3f
 #define FAINT .6f
-#define PATIENCE 10
+#define PATIENCE 6
 #define QUICK_F .6f
-#define DOUBTS 5
+#define DOUBTS 3
 #define FIRST_N 170
-#define SHORT_N 470
+#define WAIT_N 24U
+#define FULL_EACH 4
+#define SWAPS 3
+#define MOST_N 800
+#define SHORT_N 530
 bool pb_think(pb_t *g, int work)
 {
     if (!g->thinking) {
         /* the first look is after two and a half seconds, then again and again as more thumps come in.
-           Once he's got a song, every other look is at the last few seconds only, to catch the next one */
+           Once he's got a song, most looks are at the last few seconds only, to catch the next one */
         const uint32_t heard = g->on_total - g->loud_at + 12; int have = heard < g->on_n ? (int)heard : g->on_n;
         if (g->quiet_n > 150 && g->on_n > 800) have = g->on_n;        /* nothing loud, but maybe a quiet beat that was there all along */
-        if (have < FIRST_N || (uint32_t)(g->on_total - g->think_at) < (g->locked ? 44U : 16U)) return false;
-        g->think_at = g->on_total; g->quick = g->locked && have > SHORT_N + 150 && g->passes % 3;
+        if (have > MOST_N) have = MOST_N;
+        if (have < FIRST_N || (uint32_t)(g->on_total - g->think_at) < (g->locked ? WAIT_N : 16U)) return false;
+        g->think_at = g->on_total; g->quick = g->locked && have > SHORT_N + 150 && g->passes % FULL_EACH;
         /* squash the loudest few, so one bump on the table doesn't count for everything */
         float top = 0, sum = 0; uint16_t hist[32] = {0}; const int n = g->quick ? SHORT_N : have, st = (g->on_i + PB_FRAMES - n) % PB_FRAMES;
         for (int i = 0; i < n; ++i) { top = maxf(top, g->onset[(st + i) % PB_FRAMES]); sum += g->onset[(st + i) % PB_FRAMES]; }
@@ -252,7 +257,7 @@ static void got_pass(pb_t *g)
     if (beaten) {
         if (*c && again) ++*c; else *c = 1;
         g->last_good = w;
-        if (*c >= 3) {
+        if (*c >= SWAPS) {
             *c = 0; g->doubt = 0; const bool new_song = near_(w.bpm, g->bpm) > .04f; if (g->quick && new_song) g->on_n = SHORT_N;
             if (new_song) g->locked = false;
             lock_to(g, &w, g->on_us); (void)memset(g->votes, 0, sizeof(g->votes));

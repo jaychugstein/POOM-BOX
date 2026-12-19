@@ -63,7 +63,7 @@ typedef struct {
     uint8_t lights, pair, next_pair, how; int64_t swap_us; int32_t swap_len;
     uint8_t scene; int32_t phrase; uint8_t act, act_next, mid, last_acts[4], dance, dance_next, last_dances[3], pat; uint16_t phrases;
     uint8_t want; uint32_t want_ms; bool worn, half; float worn_bpm; uint32_t worn_ms;
-    float on_avg; uint32_t kick_ms; uint16_t kicks;     /* each thump, the moment it's felt */
+    float on_avg, trust; uint32_t kick_ms; uint16_t kicks;     /* each thump, the moment it's felt */
     const char *line; uint32_t say_ms; uint16_t say_len; uint8_t said;
     float hue, spread; uint8_t colours, last_pats[3]; uint16_t kick_seen; int turn_seen; uint32_t faint_ms;     /* the lights */
     bool hold, drop, stopped; uint32_t hold_ms, drop_ms, stop_ms; int32_t drop_beat;
