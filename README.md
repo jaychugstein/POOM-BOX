@@ -1,16 +1,22 @@
 # POOM BOX
 
-![POOM BOX on a POOM, smiling in front of a speaker](pictures/header.png)
+<p align="center">
+  <img src="pictures/header.png" alt="POOM BOX on a POOM, smiling in front of a speaker">
+</p>
 
-[![Install on your POOM](https://jaychugstein.github.io/POOM-Apps/images/install.png)](https://jaychugstein.github.io/POOM-Apps/#PoomBox)
+<p align="center">
+  <a href="https://jaychugstein.github.io/POOM-Apps/#PoomBox"><img src="https://jaychugstein.github.io/POOM-Apps/images/install.png" alt="Install on your POOM" width="200"></a>
+</p>
 
 **Meet your new party buddy. He has no ears and no microphone. He has never heard a song in his life. He literally feels the vibe, and he will out-dance you anyway.**
 
 POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POOM](https://github.com/The-POOM/the_poom) handheld. Stand him up on your speaker, or right beside it, and play something with bass. He feels it through his feet, works out the beat all by himself, and dances.
 
-![POOM BOX on a speaker, dancing](pictures/on-a-speaker.gif)
+<p align="center">
+  <img src="pictures/on-a-speaker.gif" alt="POOM BOX on a speaker, dancing">
+</p>
 
-*Really him, on a real speaker. Flashing lights, obviously.*
+<p align="center"><em>Really him, on a real speaker. Flashing lights, obviously.</em></p>
 
 **Version 0.9** · [Meet him](#meet-poom-box) · [How to use him](#how-to-use-him) · [How he feels music](#how-he-feels-music) · [Put him on your POOM](#put-him-on-your-poom)
 
@@ -34,7 +40,9 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 
 **Dream:** A bigger subwoofer.
 
-![Some of his faces](pictures/faces.png)
+<p align="center">
+  <img src="pictures/faces.png" alt="Some of his faces">
+</p>
 
 ## How to use him
 
@@ -42,11 +50,15 @@ POOM BOX is a pair of sunglasses with a face behind them, and he lives in a [POO
 2. **Stand him up** on top of your speaker, or right beside it on the same table or shelf. He's made to be standing, so everyone can see his face and the lights.
 3. Play something with bass.
 
-![The POOM BOX title screen, with dancing speakers and lights](pictures/poom-box.gif)
+<p align="center">
+  <img src="pictures/poom-box.gif" alt="The POOM BOX title screen, with dancing speakers and lights">
+</p>
 
 That's it. There's nothing to set up and nothing to press. He keeps adjusting himself to the music and the room. If nothing happens, he'll tell you to crank it up, and he's usually right.
 
-![POOM BOX dancing to house, rock and drum and bass](pictures/dancing.gif)
+<p align="center">
+  <img src="pictures/dancing.gif" alt="POOM BOX dancing to house, rock and drum and bass">
+</p>
 
 ### Things to try
 
@@ -141,11 +153,15 @@ Salsa beats him, because its bass lands between the beats. Trap and very fast me
 
 **The lights flash in time with the music, and you can't turn that down, only off.** If flashing lights are a problem for you, or for anyone nearby, press **up** until it says LIGHTS: OFF.
 
-![POOM BOX being picked up, bounced, swayed, spun and put down](pictures/with-you.gif)
+<p align="center">
+  <img src="pictures/with-you.gif" alt="POOM BOX being picked up, bounced, swayed, spun and put down">
+</p>
 
 ## Put him on your POOM
 
-[![Install on your POOM](https://jaychugstein.github.io/POOM-Apps/images/install.png)](https://jaychugstein.github.io/POOM-Apps/#PoomBox)
+<p align="center">
+  <a href="https://jaychugstein.github.io/POOM-Apps/#PoomBox"><img src="https://jaychugstein.github.io/POOM-Apps/images/install.png" alt="Install on your POOM" width="200"></a>
+</p>
 
 1. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/#PoomBox)** in **Chrome or Edge** on a computer.
 2. Switch your POOM off and plug it in, using its right-side port. Hold **A** while you switch it on.
