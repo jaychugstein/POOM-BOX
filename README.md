@@ -1,7 +1,7 @@
 # POOM BOX
 
 <p align="center">
-  <img src="pictures/header.png" alt="POOM BOX on a POOM, smiling in front of a speaker">
+  <img src="pictures/on-a-poom.gif" alt="POOM BOX dancing on a POOM, lights and all">
 </p>
 
 <p align="center">
