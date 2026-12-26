@@ -170,6 +170,10 @@ Salsa beats him, because its bass lands between the beats. Trap and very fast me
 
 To open him again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**. Your POOM needs firmware 1.0.19 or newer.
 
+**To keep him on your SD card**, click **Put it on my SD card** on the install page instead. He goes in the **JC Collection** folder. Then open **THE GAMER**, **GAME SLOT**, **LOAD NEW BIN**, then **JC Collection**, and pick him.
+
+**Got an SD card reader?** [Download PoomBox.bin](https://github.com/jaychugstein/POOM-Apps/raw/main/apps/PoomBox.bin) and copy it into the card's `apps` folder, then open **THE GAMER**, **GAME SLOT**, **LOAD NEW BIN** and pick it.
+
 <details>
 <summary>Build him into the firmware yourself</summary>
 
